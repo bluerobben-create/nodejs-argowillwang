@@ -9,7 +9,9 @@
   "private": false,
   "scripts": {
     "dev": "node index.js",
-    "start": "node index.js"
+    "start": "node index.js",
+    "minimax": "node minimax.js",
+    "minimax:dev": "MINIMAX_PORT=3001 node minimax.js"
   },
   "dependencies": {
     "axios": "latest",
